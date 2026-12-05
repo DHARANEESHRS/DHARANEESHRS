@@ -44,11 +44,7 @@ A machine learning application that predicts flight fares using a Random Forest 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DHARANEESHRS&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHARANEESHRS&layout=compact&theme=tokyonight" />
+  <img src="https://github-stats-extended.vercel.app/api?username=DHARANEESHRS&show_icons=true&theme=tokyonight" height="180"/>
 </p>
 
 ## 🔥 Contribution Streak
@@ -56,6 +52,8 @@ A machine learning application that predicts flight fares using a Random Forest 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=DHARANEESHRS&theme=tokyonight&hide_border=true" />
 </p>
+
 ---
+
 
 *Always learning, building, and exploring new technologies.* 🚀
