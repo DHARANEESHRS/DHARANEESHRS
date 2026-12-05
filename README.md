@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.png" width="100%" alt="Dharaneesh R S - Data Science, Machine Learning and AI">
+  <img src="./profile-banner.png" width="100%" alt="Dharaneesh R S">
 </p>
 # Hi there! 👋 I'm Dharaneesh R S
 
