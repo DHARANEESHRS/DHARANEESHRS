@@ -58,7 +58,7 @@ A machine learning application that predicts flight fares using a Random Forest 
 - **Source Code:** [GitHub Repository](https://github.com/DHARANEESHRS/Flight-Fare-Analysis)
 - **Live Application:** [Try the Live Demo](https://flight-fare-analysisgit-38ny7ebofcaet7vrntkfdt.streamlit.app/)
 
----
+
 
 ## 📫 Connect With Me
 
