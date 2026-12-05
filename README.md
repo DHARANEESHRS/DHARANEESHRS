@@ -46,6 +46,7 @@ A machine learning application that predicts flight fares using a Random Forest 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=DHARANEESHRS&show_icons=true&theme=tokyonight" height="180"/>
 </p>
+
 ## 🚀 Featured Projects
 
 ### ✈️ Flight Fare Prediction
