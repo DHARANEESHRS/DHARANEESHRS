@@ -72,11 +72,6 @@ A machine learning application that predicts flight fares using a Random Forest 
 </p>
 
 
----
-
-
-
-
 
 ## 🔥 Contribution Streak
 
@@ -84,7 +79,6 @@ A machine learning application that predicts flight fares using a Random Forest 
   <img src="https://streak-stats.demolab.com?user=DHARANEESHRS&theme=tokyonight&hide_border=true" />
 </p>
 
----
 
 
 *Always learning, building, and exploring new technologies.* 🚀
