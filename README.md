@@ -41,6 +41,18 @@ A machine learning application that predicts flight fares using a Random Forest 
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DHARANEESHRS&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHARANEESHRS&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DHARANEESHRS&theme=tokyonight&hide_border=true" />
+</p>
 ---
 
 *Always learning, building, and exploring new technologies.* 🚀
