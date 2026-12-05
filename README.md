@@ -48,17 +48,14 @@ A machine learning application that predicts flight fares using a Random Forest 
 </p>
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>✈️ Flight Fare Prediction</h3>
-      <p>Machine learning application that predicts flight fares using a Random Forest Regressor.</p>
-      <p><strong>Tech:</strong> Python, Pandas, Scikit-learn, Streamlit</p>
-      <a href="https://github.com/DHARANEESHRS/Flight-Fare-Analysis">📂 Source Code</a> |
-      <a href="https://flight-fare-analysisgit-38ny7ebofcaet7vrntkfdt.streamlit.app/">🌐 Live Demo</a>
-    </td>
-  </tr>
-</table>
+### ✈️ Flight Fare Prediction
+
+A machine learning application that predicts flight fares using a Random Forest Regressor.
+
+- **Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit
+- **Model Performance:** R² Score: 0.9012
+- **Source Code:** [GitHub Repository](https://github.com/DHARANEESHRS/Flight-Fare-Analysis)
+- **Live Application:** [Try the Live Demo](https://flight-fare-analysisgit-38ny7ebofcaet7vrntkfdt.streamlit.app/)
 
 ---
 
@@ -68,11 +65,15 @@ A machine learning application that predicts flight fares using a Random Forest 
   <a href="https://github.com/DHARANEESHRS">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <!-- Replace the URL below with your actual LinkedIn profile URL -->
   <a href="https://www.linkedin.com/in/dharaneeshrs/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+
+
+---
+
+
 
 
 
