@@ -69,7 +69,7 @@ A machine learning application that predicts flight fares using a Random Forest 
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <!-- Replace the URL below with your actual LinkedIn profile URL -->
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/dharaneeshrs/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
