@@ -74,9 +74,7 @@ A machine learning application that predicts flight fares using a Random Forest 
   </a>
 </p>
 
-<p align="center">
-  <i>Always learning, building, and exploring new technologies. 🚀</i>
-</p>
+
 
 ## 🔥 Contribution Streak
 
