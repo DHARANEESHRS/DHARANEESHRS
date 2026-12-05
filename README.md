@@ -46,6 +46,37 @@ A machine learning application that predicts flight fares using a Random Forest 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=DHARANEESHRS&show_icons=true&theme=tokyonight" height="180"/>
 </p>
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>✈️ Flight Fare Prediction</h3>
+      <p>Machine learning application that predicts flight fares using a Random Forest Regressor.</p>
+      <p><strong>Tech:</strong> Python, Pandas, Scikit-learn, Streamlit</p>
+      <a href="https://github.com/DHARANEESHRS/Flight-Fare-Analysis">📂 Source Code</a> |
+      <a href="https://flight-fare-analysisgit-38ny7ebofcaet7vrntkfdt.streamlit.app/">🌐 Live Demo</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/DHARANEESHRS">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <!-- Replace the URL below with your actual LinkedIn profile URL -->
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Always learning, building, and exploring new technologies. 🚀</i>
+</p>
 
 ## 🔥 Contribution Streak
 
