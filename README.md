@@ -25,8 +25,8 @@ A machine learning application that predicts flight fares using a Random Forest 
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile URL
-- 🐙 GitHub: [DHARANEESHRS](https://github.com/DHARANEESHRS)
+- 💼 LinkedIn: https://www.linkedin.com/in/dharaneeshrs/
+
 
 ## 🛠️ Tech Stack
 
