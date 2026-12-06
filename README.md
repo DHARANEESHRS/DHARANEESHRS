@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./profile-banner.png" width="100%" alt="Dharaneesh R S">
 </p>
+
 # Hi there! 👋 I'm Dharaneesh R S
 
 ### Aspiring Data Science & Machine Learning Professional
